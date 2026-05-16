@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marvtech Service Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="booking-container">
+        <div class="booking-form">
+            <h2>Book a Service</h2>
+            
+            <label>Select Service</label>
+            <select id="serviceSelect">
+                <option value="0">-- Choose Service --</option>
+                <option value="50">Laptop Repair (N50)</option>
+                <option value="120">Network Setup (N120)</option>
+                <option value="80">Data Analysis (N80)</option>
+            </select>
+
+            <label>Appointment Date</label>
+            <input type="date" id="bookingDate">
+
+            <button id="bookBtn">Confirm Booking</button>
+        </div>
+
+        <div class="booking-summary" id="summaryBox">
+            <h3>Booking Details</h3>
+            <p>Service: <span id="sumService">None</span></p>
+            <p>Date: <span id="sumDate">Not selected</span></p>
+            <p>Total Cost: <span id="sumCost">$0</span></p>
+            <div id="statusMessage"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
